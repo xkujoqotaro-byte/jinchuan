@@ -54,6 +54,17 @@
 
 ---
 
+## 下载与试用
+
+如果你只想先试试看，可以直接前往 [Releases 页面](https://github.com/xkujoqotaro-byte/jinchuan/releases) 下载对应版本的预编译包（附 `SHA256SUMS.txt`）：
+
+- **Windows 端**：下载 `JinChuan-Desktop-*-win-x64.exe` 直接双击运行即可（默认在同目录或 D 盘保存数据，无需安装）。
+  - *说明*：个人项目未购买商业代码签名证书，Windows SmartScreen 可能会弹出「未知发布者」提示；如果你对预编译文件不放心，非常建议直接查看源码并按下方步骤自行构建。
+  - 如需使用「外网访问」，请从 [Cloudflare 官方 Releases](https://github.com/cloudflare/cloudflared/releases) 下载 `cloudflared-windows-amd64.exe`，重命名为 `cloudflared.exe` 放在桌面端 EXE 同目录下。
+- **Android 端**：下载 `JinChuan-Android-*.apk` 安装即可（Android 8.0+，仅申请网络与相机权限）。
+
+---
+
 ## 目录结构
 
 ```text
