@@ -1,0 +1,34 @@
+# Runtime data, private keys, and secrets (NEVER commit)
+Data/
+Downloads/
+dist/
+*.jks
+*.keystore
+*.pem
+*.key
+signing.json
+trusted-device.json
+tunnel-config.json
+desktop-session.txt
+native-pipe.json
+chat.sqlite
+
+# Compiled binaries & build artifacts
+*.exe
+*.apk
+*.apk.idsig
+*.class
+*.dex
+*.jar
+*.zip
+android/classes/
+android/dex/
+tests/e2ee_classes/
+tests/tmp*/
+
+# Python & OS caches
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
